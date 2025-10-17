@@ -1,0 +1,27 @@
+### GET all books
+GET http://localhost:5000/books
+
+### POST create book
+POST http://localhost:5000/books
+Content-Type: application/json
+
+{
+  "judul": "Laskar Pelangi",
+  "pengarang": "Andrea Hirata",
+  "penerbit": "Bentang Pustaka",
+  "tahunTerbit": 2005,
+  "kategori": "Novel",
+  "stok": 10,
+  "rak": "A3"
+}
+
+### PUT update book (ganti :id)
+PUT http://localhost:5000/books/:id
+Content-Type: application/json
+
+{
+  "stok": 12
+}
+
+### DELETE book
+DELETE http://localhost:5000/books/:id
